@@ -9,7 +9,7 @@ import lombok.Data;
 
 @Entity
 @Data
-public class AuditLog extends BaseEntity{
+public class AuditLog  {
     @Id @GeneratedValue
     private Long id;
     private String entityName;
